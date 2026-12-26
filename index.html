@@ -165,6 +165,13 @@ p { margin: 0; }
 .top nav a.get { background: var(--chalk); color: var(--ink); }
 .top nav a.get:hover { background: #fff; }
 @media (max-width: 640px) { .top nav a.hide-s { display: none; } }
+.top nav a.get { white-space: nowrap; }
+@media (max-width: 420px) {
+  .brand { font-size: 1rem; gap: 9px; }
+  .brand img { width: 34px; height: 34px; border-radius: 9px; }
+  .top nav a.get { padding: 11px 13px; font-size: 0.92rem; }
+}
+@media (max-width: 350px) { .brand { font-size: 0.88rem; gap: 7px; } }
 
 .hero { display: grid; gap: 0; grid-template-areas: "head" "stage" "body"; }
 .hero-head { grid-area: head; padding-block: 18px 6px; }
